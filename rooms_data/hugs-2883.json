@@ -1,0 +1,39 @@
+{
+  "intimacy": 100,
+  "needs": {
+    "hunger": 97.77973999999892,
+    "energy": 100,
+    "fun": 100
+  },
+  "loveCoins": 472,
+  "decor": {
+    "bouquet": true,
+    "cake": true,
+    "kittyAdopted": false,
+    "projector": true,
+    "canopy": false
+  },
+  "highScores": {
+    "claw": 0,
+    "pancake": 3170,
+    "rhythm": 6252,
+    "photo": 786
+  },
+  "profile": {
+    "herName": "My Love",
+    "himName": "Me",
+    "loveNote": "Even on ordinary quiet nights, every little moment with you — eating together, scrolling side-by-side, falling asleep next to you — is my favorite part of life. Welcome to our cozy little flat. ♥",
+    "secretNote": "You filled our flat to 100% intimacy! Thank you for being my safest home, my sweetest smile, and my favorite person in the whole world. Always yours. ♥"
+  },
+  "stats": {
+    "hugs": 3,
+    "kisses": 4,
+    "cuddles": 1,
+    "meals": 3,
+    "sleeps": 1,
+    "dances": 0,
+    "whims": 2,
+    "totalActions": 14
+  },
+  "gameHour": 6.19756399999998
+}

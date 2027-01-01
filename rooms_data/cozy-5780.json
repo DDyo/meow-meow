@@ -1,0 +1,39 @@
+{
+  "intimacy": 95.55744000001873,
+  "needs": {
+    "hunger": 97.48475999999822,
+    "energy": 100,
+    "fun": 100
+  },
+  "loveCoins": 296,
+  "decor": {
+    "bouquet": false,
+    "cake": false,
+    "kittyAdopted": false,
+    "projector": false,
+    "canopy": false
+  },
+  "highScores": {
+    "claw": 0,
+    "pancake": 2640,
+    "rhythm": 0,
+    "photo": 0
+  },
+  "profile": {
+    "herName": "meow meow phyllis",
+    "himName": ">A< ddlee",
+    "loveNote": "Super super gua ju neiii ♥ we can stick ju all the time here!",
+    "secretNote": "You filled our flat to 100% intimacy! Thank you for being my safest home, my sweetest smile, and my favorite person in the whole world. Always yours. ♥"
+  },
+  "stats": {
+    "hugs": 2,
+    "kisses": 1,
+    "cuddles": 1,
+    "meals": 2,
+    "sleeps": 1,
+    "dances": 0,
+    "whims": 1,
+    "totalActions": 9
+  },
+  "gameHour": 20.89694400000218
+}

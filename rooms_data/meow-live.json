@@ -1,0 +1,39 @@
+{
+  "intimacy": 100,
+  "needs": {
+    "hunger": 86.96819800001126,
+    "energy": 81.38509700004744,
+    "fun": 100
+  },
+  "loveCoins": 1074,
+  "decor": {
+    "bouquet": true,
+    "cake": false,
+    "kittyAdopted": true,
+    "projector": false,
+    "canopy": false
+  },
+  "highScores": {
+    "claw": 1050,
+    "pancake": 4025,
+    "rhythm": 0,
+    "photo": 1113
+  },
+  "profile": {
+    "herName": "wu wu meow meow",
+    "himName": ">A<",
+    "loveNote": "Even on ordinary quiet nights, every little moment with you — eating together, scrolling side-by-side, falling asleep next to you — is my favorite part of life. Welcome to our cozy little flat. ♥",
+    "secretNote": "You filled our flat to 100% intimacy! Thank you for being my safest home, my sweetest smile, and my favorite person in the whole world. Always yours. ♥"
+  },
+  "stats": {
+    "hugs": 17,
+    "kisses": 19,
+    "cuddles": 5,
+    "meals": 6,
+    "sleeps": 2,
+    "dances": 0,
+    "whims": 6,
+    "totalActions": 54
+  },
+  "gameHour": 17.020649199993116
+}
